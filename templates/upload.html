@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upload CSV — BulkUploadPrototype</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+<header>
+<h1>Upload CSV</h1>
+<a href="{{ url_for('index') }}" class="link">&larr; Back to home</a>
+</header>
+
+
+<main class="card">
+{% if message %}
+<div class="message">{{ message }}</div>
+{% endif %}
+
+
+<form method="post" action="{{ url_for('upload_csv') }}" enctype="multipart/form-data">
+<label for="file">Choose CSV file</label>
+<input id="file" name="file" type="file" accept=".csv" required>
+
+
+<div class="actions">
+<button class="btn" type="submit">Upload File</button>
+<a class="btn secondary" href="{{ url_for('index') }}">Cancel</a>
+</div>
+</form>
+
+
+<section class="notes">
+<h3>CSV format</h3>
+<p>Each row should follow: <code>name,price,description,image_url</code></p>
+</section>
+</main>
+
+
+<footer>
+<small>Files are stored in <code>uploads/</code>.</small>
+</footer>
+</div>
+</body>
+</html>

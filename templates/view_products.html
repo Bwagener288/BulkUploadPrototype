@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Products</title>
+</head>
+<body>
+    <h1>Product List</h1>
+    <p>Sort by: 
+        <a href="{{ url_for('view_products', sort='name') }}">Name</a> | 
+        <a href="{{ url_for('view_products', sort='price') }}">Price</a>
+    </p>
+    <table border="1">
+        <tr><th>Name</th><th>Price</th><th>Description</th></tr>
+        {% for product in products %}
+        <tr>
+            <td>{{ product.name }}</td>
+            <td>{{ product.price }}</td>
+            <td>{{ product.description }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

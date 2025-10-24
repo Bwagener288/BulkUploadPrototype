@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BulkUploadPrototype</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+<header>
+<h1>BulkUploadPrototype</h1>
+<p>Simple demo: add single products or upload a CSV of products.</p>
+</header>
+
+
+<main>
+<nav class="card">
+<a class="btn" href="{{ url_for('add_product') }}">Add Single Product</a>
+<a class="btn" href="{{ url_for('upload_csv') }}">Upload CSV</a>
+</nav>
+
+
+<section class="card">
+<h2>How to use</h2>
+<ol>
+<li>To add one product at a time, click "Add Single Product" and complete the form.</li>
+<li>To upload many products, prepare a CSV with columns: <code>name,price,description,image_url</code> and use "Upload CSV".</li>
+<li>Uploaded CSV files are saved to the <code>uploads/</code> folder on the server.</li>
+</ol>
+</section>
+</main>
+
+
+<footer>
+<small>Intern: BulkUploadPrototype — Demo app</small>
+</footer>
+</div>
+</body>
+</html>

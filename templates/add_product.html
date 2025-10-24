@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add Product — BulkUploadPrototype</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+<header>
+<h1>Add Single Product</h1>
+<a href="{{ url_for('index') }}" class="link">&larr; Back to home</a>
+</header>
+
+
+<main class="card">
+<form method="post" action="{{ url_for('add_product') }}">
+<label for="name">Product name</label>
+<input id="name" name="name" type="text" required>
+
+
+<label for="price">Price</label>
+<input id="price" name="price" type="text" required>
+
+
+<label for="description">Description</label>
+<textarea id="description" name="description" rows="4"></textarea>
+
+
+<label for="image_url">Image URL (optional)</label>
+<input id="image_url" name="image_url" type="url">
+
+
+<div class="actions">
+<button class="btn" type="submit">Add Product</button>
+<a class="btn secondary" href="{{ url_for('index') }}">Cancel</a>
+</div>
+</form>
+</main>
+
+
+<footer>
+<small>Saved products are appended to <code>uploads/products.csv</code></small>
+</footer>
+</div>
+</body>
+</html>

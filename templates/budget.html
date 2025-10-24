@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Budget Calculator</title>
+</head>
+<body>
+    <h1>Greedy Budget Calculator</h1>
+    <form method="POST">
+        <input type="number" step="0.01" name="budget" placeholder="Enter budget amount">
+        <button type="submit">Calculate</button>
+    </form>
+    {% if count != None %}
+        <p>You can buy {{ count }} items within your budget.</p>
+    {% endif %}
+</body>
+</html>

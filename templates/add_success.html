@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Added — BulkUploadPrototype</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+<header>
+<h1>Product added</h1>
+<a href="{{ url_for('index') }}" class="link">&larr; Back to home</a>
+</header>
+
+
+<main class="card">
+<p>Successfully added <strong>{{ name }}</strong>.</p>
+<p>You can add another product or return to the home page.</p>
+
+
+<div class="actions">
+<a class="btn" href="{{ url_for('add_product') }}">Add another</a>
+<a class="btn secondary" href="{{ url_for('index') }}">Home</a>
+</div>
+</main>
+
+
+<footer>
+<small>Entry appended to <code>uploads/products.csv</code></small>
+</footer>
+</div>
+</body>
+</html>
